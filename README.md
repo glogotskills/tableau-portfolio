@@ -13,7 +13,28 @@ Analyzed customer and sales data to identify performance trends, key metrics, an
 Skills:
 - Tableau
 - Data visualization
+- KPI reportin# Tableau Portfolio
+
+A collection of data visualization projects created using Tableau Public.
+
+🔗 View all interactive dashboards:
+[My Tableau Public Profile](https://public.tableau.com/app/profile/gloria.charles/vizzes)
+
+---
+
+## 📊 Customer & Sales Performance Dashboard
+
+Interactive Dashboard:
+[View on Tableau Public](https://public.tableau.com/app/profile/gloria.charles/vizzes)
+
+Description:
+Analyzed customer and sales data to identify performance trends, key metrics, and business insights through interactive visualizations.
+
+Skills:
+- Tableau
+- Data visualization
 - KPI reporting
+- Business analysis
 - Business analysis
 
 
