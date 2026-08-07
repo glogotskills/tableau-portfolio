@@ -25,7 +25,7 @@ Skills:
 ## 📱 iPhone Sales Dashboard
 
 Interactive Dashboard:
-(https://public.tableau.com/app/profile/gloria.charles/viz/iphonesalesdashboard/IPHONESALESDASHBOARD)
+[View on Tableau Public](https://public.tableau.com/app/profile/gloria.charles/viz/iphonesalesdashboard/IPHONESALESDASHBOARD)
 
 Description:
 Explored iPhone sales performance, product trends, and customer purchasing patterns.
