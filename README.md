@@ -9,7 +9,7 @@ A collection of data visualization projects created using Tableau Public.
 ## 📊 Customer & Sales Performance Dashboard
 
 Interactive Dashboard:
-[View on Tableau Public](https://public.tableau.com/app/profile/gloria.charles/vizzes)
+[View on Tableau Public](https://public.tableau.com/app/profile/gloria.charles/viz/CustomerSalesPerformanceDashboard_17784981973740/CustomerSalesPerformanceDashboard)
 
 Description:
 Analyzed customer and sales data to identify performance trends, key metrics, and business insights through interactive visualizations.
