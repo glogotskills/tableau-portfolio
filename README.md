@@ -39,7 +39,7 @@ Skills:
 ## 🎓 Admissions Dashboard
 
 Interactive Dashboard:
-(https://public.tableau.com/app/profile/gloria.charles/viz/Week3_Gloria_Charles_Dashboard_/FinalAdmissionsDashboard)
+[View on Tableau Public](https://public.tableau.com/app/profile/gloria.charles/viz/Week3_Gloria_Charles_Dashboard_/FinalAdmissionsDashboard)
 
 Description:
 Analyzed admissions data to understand enrollment patterns and performance indicators.
